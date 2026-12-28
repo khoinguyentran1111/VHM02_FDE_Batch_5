@@ -2,29 +2,26 @@
 
 Trường Thành. Bootcamp FDE, khách hư cấu Địa ốc Mây Xanh. Toàn bộ dữ liệu là giả.
 
-## Nhờ Vinh
+## Nhờ Vinh, làm theo đúng thứ tự
 
-Bạn đọc giúp mình hai tài liệu, rồi trả lời năm câu hỏi ở dưới:
+Việc 1 cần làm **trước khi** đọc bảng luật, để cách nghĩ của mình không ảnh hưởng đến bài của bạn.
 
-1. [Insight](Define/De2_01_Insight.md)
-2. [User story và bảng luật](Define/De2_02_US_va_BangLuat.md)
+| Thứ tự | Việc | Mở file |
+|---|---|---|
+| **1** | Tự giải 5 ca khó, khoảng 10 phút, rồi gửi bài cho mình qua Teams | [PhieuGiai_5ca.xlsx](1_GiaiCaKho/PhieuGiai_5ca.xlsx) |
+| **2** | Đọc insight, bảng luật và trả lời năm câu hỏi | [Câu hỏi sau khi giải](2_CauHoi_SauKhiGiai.md) |
+| **3** (không bắt buộc) | Ra khoảng 8 khoản tiền mới kèm đáp án của bạn | [CaKin_MAU.xlsx](3_RaCaKin/CaKin_MAU.xlsx) |
 
-### Câu hỏi
+**Tải file Excel:** bấm vào file, rồi bấm nút tải xuống (Download raw file). Ô vàng là ô cần điền.
 
-1. **Luật có trái nhau không?** Có khoản tiền nào mà hai người đọc bảng luật sẽ ra hai kết luận khác nhau không? Nếu có, cho mình một ví dụ.
-2. **BR5 và BR6 có quá chặt không?** Tên và số tiền cùng khớp đúng một khách, nhưng không có mã căn, thì mình vẫn để Cần xác nhận.
-3. **BR3 có hợp lý không?** Tên khách và mã căn trong nội dung chỉ về hai người khác nhau thì mình để Chưa tìm ra, kể cả khi số tiền khớp với khách được nêu tên. Khách đó không được hỏi và có thể vẫn bị nhắc nợ.
-4. **BR5 có quá lỏng không?** Người khác trả hộ, ghi đủ tên khách và mã căn, thì mình để Đã rõ mà không cần giấy uỷ quyền.
-5. **BR10 và BR11:** hỏi tối đa 3 khách và chờ 14 ngày có hợp lý không? Nếu khách không trả lời thì nên tạm dừng nhắc nợ đến khi nào?
+## Ba điều cần giữ
 
-Ngoài ra, insight nào bạn thấy căn cứ còn yếu thì góp ý giúp mình.
+1. **Tự giải một mình.** Không hỏi trợ lý AI, chưa mở thư mục `Define` và `GopY` trước khi gửi bài việc 1.
+2. **Chỉ dùng dữ liệu giả.**
+3. **Bài việc 1 và việc 3 gửi qua Teams, đừng đẩy lên đây.** Kho này công khai.
 
-**Cách trả lời:** nhắn qua Teams, hoặc đẩy file góp ý lên nhánh của bạn.
+Sau khi nhận bài việc 1, mình so với đáp án của mình. Chỗ lệch thì hai bên cùng tìm căn cứ; ca nào chưa thống nhất thì mình chưa dùng.
 
-### Nếu còn thời gian (không bắt buộc)
+## Cho Khôi
 
-Ra giúp mình khoảng 8 khoản tiền mới kèm đáp án của bạn, theo mẫu [CaKin_MAU.xlsx](2_RaCaKin/CaKin_MAU.xlsx). Việc này xin gửi **qua Teams, đừng đẩy lên đây**, vì mình dùng làm ca kín.
-
-## Góp ý cho Khôi
-
-[Trả lời ba câu hỏi của Khôi](GopY/GopY_cho_Khoi.md)
+[Góp ý cho ba câu hỏi của Khôi](GopY/GopY_cho_Khoi.md)
