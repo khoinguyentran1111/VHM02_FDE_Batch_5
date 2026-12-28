@@ -8,7 +8,7 @@
 | Ngày | 28/12/2026 |
 | Tài liệu đi kèm | [De2_02_US_va_BangLuat.md](De2_02_US_va_BangLuat.md) |
 
-**Độ chắc:** chưa phỏng vấn được người làm công nợ. Insight 1–5 rút ra khi tự dò tay 20 khoản tiền hư cấu với 40 khoản nợ, mất 28,5 phút. Dữ liệu dò tay do nhóm tự tạo nên khó đại diện cho mọi lỗi thật. Insight 6–8 dựa trên quy trình và hướng dẫn công khai.
+**Độ chắc:** chưa phỏng vấn được người làm công nợ. Insight 1–5 rút ra khi tự dò tay 20 khoản tiền hư cấu với 40 khoản nợ, mất 28,5 phút. Dữ liệu dò tay là tự tạo, có Claude hỗ trợ soạn, nên khó đại diện cho mọi lỗi thật. Insight 6–8 dựa trên quy trình và hướng dẫn công khai.
 
 | # | Kế toán vướng ở đâu, vì sao | Biết từ đâu | Bài thay đổi ở đâu |
 |---|---|---|---|
