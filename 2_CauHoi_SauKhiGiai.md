@@ -7,6 +7,8 @@ Bạn đọc hai tài liệu, rồi trả lời năm câu hỏi ở dưới:
 1. [Insight](Define/De2_01_Insight.md)
 2. [User story và bảng luật](Define/De2_02_US_va_BangLuat.md)
 
+> Các câu hỏi dưới đây viết cho bảng luật bản 1. Vinh đã trả lời ngày 28/12/2026, và bảng luật hiện là bản 2.
+
 ## Câu hỏi
 
 1. **Luật có trái nhau không?** Có khoản tiền nào mà hai người đọc bảng luật sẽ ra hai kết luận khác nhau không? Nếu có, cho mình một ví dụ.

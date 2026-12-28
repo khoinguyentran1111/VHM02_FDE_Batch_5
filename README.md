@@ -2,6 +2,10 @@
 
 Trường Thành. Bootcamp FDE, khách hư cấu Địa ốc Mây Xanh. Toàn bộ dữ liệu là giả.
 
+## Trạng thái
+
+Vinh đã giải 5 ca và góp ý ngày 28/12/2026. Cảm ơn Vinh! [Bảng luật bản 2](Define/De2_02_US_va_BangLuat.md) đã sửa theo góp ý. Phần dưới giữ lại để ghi nhận cách nhờ duyệt chéo.
+
 ## Nhờ Vinh, làm theo đúng thứ tự
 
 Việc 1 cần làm **trước khi** đọc bảng luật, để cách nghĩ của mình không ảnh hưởng đến bài của bạn.
