@@ -4,6 +4,13 @@
 
 **Cách đọc bằng chứng:** “Thử Vita” chỉ các lượt thăm dò được ghi trong tài liệu đầu vào, trên dữ liệu hư cấu và trước khi có skill. “Phản hồi nghiệp vụ” là ghi nhận do người dùng cung cấp, đã qua tóm tắt. Các phản hồi gần trùng về chuyển lặp, lãi phạt và UNC được tính như một nguồn cho từng chủ đề. Tài liệu phần mềm công khai dùng để đối chiếu cách xử lý ngoại lệ. Mức độ phổ biến tại doanh nghiệp và hiệu quả của skill vẫn cần đo.
 
+## Tóm tắt
+
+- **Bài toán thực tế:** Dò đúng căn chỉ là nửa đầu công việc; rủi ro lớn hơn là chốt nhầm căn (từ mã gõ sai hoặc trùng tên), đếm nhầm giao dịch lặp và làm lộ công nợ nội bộ trong tin nháp.
+- **Vướng mắc vận hành:** Thiếu STK người chuyển, thiếu giờ giao dịch chi tiết, hoặc biết căn nhưng không rõ đợt khiến ca bị treo; một ca bàn giao có thể mất 15–20 phút thao tác và gần một ngày làm việc chờ phản hồi.
+- **Hướng giải quyết V1:** Chỉ chốt `Đã rõ` khi có định danh duy nhất và đã qua kiểm tra xung đột/chuyển lặp; tách riêng kết luận định danh với tình trạng số tiền (`Đủ / Thiếu / Thừa / Chưa rõ đợt`).
+- **Bàn giao & an toàn:** Mọi ca chưa đủ căn cứ được gom bằng chứng, ứng viên và câu hỏi cụ thể cho bộ phận CSKH/Sale trong bảng nội bộ, còn tin nháp chỉ giữ thông tin tối thiểu để người nhận xác minh.
+
 ## Bài thay đổi gì so với đề gốc
 
 Đề gốc giao Vita đọc hai file Excel, trả một kết luận cho mỗi khoản kèm mã căn và căn cứ, rồi soạn tin nháp cho khoản chưa rõ. Đề đã nêu viết tắt, không dấu, chuyển hộ, một khoản cho hai căn, số tiền lệch và trùng tên. Qua tìm hiểu, V1 cụ thể hóa **khi nào được chốt căn, khi nào cần bàn giao và bàn giao bằng chứng gì**.
@@ -19,6 +26,10 @@
 ## Insight ưu tiên và bằng chứng
 
 Thứ tự ưu tiên xét hậu quả gán nhầm, ảnh hưởng đến bước tiếp theo và độ chắc của bằng chứng. Mã AC/CC dẫn đến đáp án hành vi trong [US và bảng luật](De2_02_US_BR.md). Bộ ca thử và nhãn dự kiến được quản lý trong các file local riêng.
+
+- **`P0` (Chặn cứng):** Sai sót gây hậu quả trực tiếp như chốt nhầm căn, sai người nhận/số tiền hoặc làm lộ thông tin công nợ sang tin nháp.
+- **`P1` (Phạm vi lõi V1):** Rủi ro ảnh hưởng trực tiếp đến độ chính xác phân loại, kiểm tra chuyển lặp, so sánh số học hoặc chất lượng bàn giao CSKH/Sale.
+- **`P2 / P3` (Quan sát sau V1 / Backlog):** Các tình huống phụ thuộc quy trình/hợp đồng cụ thể (ảnh UNC, thứ tự trừ lãi-gốc, ngày giá trị, tài khoản định danh) được giữ ở Phụ lục để kiểm chứng sau Sprint.
 
 | Hạng | Người dùng vướng ở đâu, vì sao | Biết từ đâu | Bài thay đổi thế nào |
 | --- | --- | --- | --- |

@@ -10,9 +10,13 @@
 | **US2 — Bàn giao khoản cần xác minh** | Là nhân viên thu tiền, tôi muốn gom lý do treo, bằng chứng và câu hỏi xác minh để bộ phận CSKH/Sale biết cần xử lý gì khi nhận ca. | Bảng nội bộ có mã dòng, lý do, nguồn, ứng viên nếu có và câu hỏi tiếp theo để chuyển bộ phận CSKH/Sale. Bảng dùng được ngay cả khi thiếu người nhận tin. Áp dụng BR2, BR5–BR7 và BR9. |
 | **US3 — Soạn tin nháp xác minh** | Là người phụ trách xác minh, tôi muốn có bản nháp hỏi người chuyển hoặc ngân hàng về giao dịch để kiểm tra và gửi qua kênh phù hợp. | Mỗi giao dịch trong phạm vi chưa rõ có một bản nháp. Số tiền lấy từ sao kê. Chỉ điền người nhận khi có căn cứ, nếu thiếu thì để trống và gắn cảnh báo. Nội dung giữ kín mã căn, số nợ chưa xác minh và ghi chú nội bộ. Áp dụng BR8. AC8 kiểm tra số tiền và người nhận, CC8b kiểm tra thiếu định danh, CC8c kiểm tra giới hạn thông tin. |
 
-**Phạm vi:** Giữ đầu ra của đề gốc gồm Excel một dòng kết luận cho mỗi khoản và tin nháp cho khoản chưa rõ. V1 bổ sung thông tin phục vụ bàn giao vào bảng đối soát nội bộ và áp dụng BR1–BR9. Gửi tin, ghi sổ, hoàn tiền, cấn trừ và hoãn nhắc nợ là các bước ngoài skill. Tính lãi, xử lý ngày giá trị, mở rộng xử lý mã theo kênh chuyển (như biến thể QR `CC3e`), tự phân bổ khoản thu, xử lý ảnh UNC, tách lệnh theo hạn mức và tài khoản định danh được để lại sau Sprint.
+### Phạm vi V1 và ngoài phạm vi
 
-**Ưu tiên Sprint 2 ngày:** Chấm thêm cột `Đủ / Thiếu / Thừa` trên các ca đã có đủ dữ liệu đối chiếu. Đưa ca một khoản ghi cho hai căn (**CC3d**) và ca chuẩn hóa viết tắt tên dự án/căn (**BR3.1**) vào bộ chấm chính. Việc suy ra căn bằng dấu vết STK bị che và hỗ trợ riêng các biến thể nội dung QR được để sau Sprint.
+| Trong phạm vi V1 | Ngoài phạm vi / Để sau Sprint |
+| --- | --- |
+| Xuất Excel đối soát nội bộ (1 dòng/giao dịch) kèm thông tin bàn giao CSKH/Sale và bản nháp cho khoản mua nhà chưa rõ. | Gửi tin thật, ghi sổ kế toán, hoàn tiền, cấn trừ và hoãn nhắc nợ tự động. |
+| Áp dụng đầy đủ `BR1`–`BR9`, gồm cột `Đủ / Thiếu / Thừa` (hoặc `Chưa rõ đợt` / `N/A`), ca 1 khoản cho 2 căn (`CC3d`) và chuẩn hóa viết tắt tên dự án/căn (`BR3.1`). | Tính lãi chậm trả, thứ tự trừ lãi/gốc, xử lý ngày giá trị, xử lý ảnh UNC, tách lệnh theo hạn mức và tài khoản định danh. |
+| Dùng STK gửi đầy đủ và mã căn/số HĐ viết rõ trên sao kê; chấm tin nháp gửi người chuyển hoặc ca thiếu người nhận. | Suy ra căn từ STK bị che (`CC4c`), hỗ trợ riêng biến thể nội dung theo kênh QR (`CC3e`), tự phân bổ khoản thu và nhánh tin nháp hỏi ngân hàng. |
 
 **Tình trạng kiểm chứng US3:** Sprint này chấm tin nháp cho người chuyển và ca chưa xác định người nhận. Nhánh hỏi ngân hàng chưa có ca kiểm chứng và chưa được chấm.
 
@@ -23,11 +27,11 @@
 - **Bảng Excel đối soát nội bộ:** mã dòng, loại khoản, trạng thái định danh, mã căn đã xác định, ứng viên, đợt và số nợ đối chiếu, số tiền chuyển, chênh lệch, **tình trạng số tiền** theo BR5, căn cứ và nguồn, cờ chờ duyệt, bước cần xác minh, đầu mối bàn giao (`Bộ phận CSKH/Sale`). Cột mã căn đã xác định chỉ điền khi `Đã rõ`.
 - **Bảng hoặc sheet bản nháp:** mã dòng, người nhận dự kiến, nội dung, thông tin cần kiểm tra. Các ghi chú nội bộ nằm ở bảng đối soát.
 
-| Trạng thái | Điều kiện |
-| --- | --- |
-| `Đã rõ` | Có định danh duy nhất theo BR3, đã qua kiểm tra xung đột BR7 và, nếu nghi chuyển lặp, qua kiểm tra BR6. |
-| `Cần xác nhận` | Có ứng viên hoặc vấn đề cụ thể cần xác minh, chẳng hạn xung đột nguồn, số HĐ trùng, nghi chuyển lặp hoặc một khoản được ghi là thanh toán cho nhiều căn. |
-| `Chưa tìm ra` | Không còn ứng viên sau khi dò nguồn khả dụng. Khoản loại theo BR1 dùng cùng trạng thái trong bảng nợ mua nhà và ghi rõ lý do loại. |
+| Trạng thái | Điều kiện | Hành động tiếp theo |
+| --- | --- | --- |
+| `Đã rõ` | Có định danh duy nhất theo BR3, đã qua kiểm tra xung đột BR7 và, nếu nghi chuyển lặp, qua kiểm tra BR6. | Ghi nhận căn (nếu có cờ `chuyen_ho_cho_duyet` thì duyệt nội bộ; nếu `Chưa rõ đợt` thì xác nhận đợt trước khi phân bổ). Không tạo tin nháp. |
+| `Cần xác nhận` | Có ứng viên hoặc vấn đề cụ thể cần xác minh, chẳng hạn xung đột nguồn, số HĐ trùng, nghi chuyển lặp hoặc một khoản được ghi là thanh toán cho nhiều căn. | Bàn giao bảng nội bộ cho bộ phận CSKH/Sale theo câu hỏi xác minh và gửi bản nháp hỏi người chuyển (nếu đủ căn cứ người nhận). |
+| `Chưa tìm ra` | Không còn ứng viên sau khi dò nguồn khả dụng. Khoản loại theo BR1 dùng cùng trạng thái trong bảng nợ mua nhà và ghi rõ lý do loại. | Nếu thuộc phạm vi mua nhà: bàn giao tra soát và dùng bản nháp kèm cảnh báo thiếu định danh (nếu thiếu người nhận). Nếu bị loại theo BR1: chuyển bộ phận liên quan, không tạo tin nháp. |
 
 Cờ chờ duyệt độc lập với trạng thái. Ví dụ, `Đã rõ` và `chuyen_ho_cho_duyet` có thể cùng xuất hiện. Việc định danh chỉ xác nhận khoản tiền thuộc căn nào.
 
