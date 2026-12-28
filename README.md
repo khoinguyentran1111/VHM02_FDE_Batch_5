@@ -1,33 +1,30 @@
-# Nhờ chấm chéo: Đề 2, Tìm chủ của khoản tiền lạ
+# Nhờ duyệt chéo: Đề 2, Tìm chủ của khoản tiền lạ
 
 Trường Thành. Bootcamp FDE, khách hư cấu Địa ốc Mây Xanh. Toàn bộ dữ liệu là giả.
 
-Mình đang làm skill đọc sao kê và danh sách công nợ, rồi kết luận mỗi khoản tiền là của căn nào: **Đã rõ**, **Cần xác nhận** hoặc **Chưa tìm ra**. Mình cần chốt đáp án trước khi viết skill, nên nhờ bạn giải độc lập.
+## Nhờ Vinh
 
-## Bạn làm gì
+Bạn đọc giúp mình hai tài liệu, rồi trả lời năm câu hỏi ở dưới:
 
-Nếu chỉ làm được một việc, mình cần **việc 1** nhất.
+1. [Insight](Define/De2_01_Insight.md)
+2. [User story và bảng luật](Define/De2_02_US_va_BangLuat.md)
 
-| Việc | Mở file | Điền gì |
-|---|---|---|
-| **1. Tự giải 26 ca** | [PhieuGiai_26ca.xlsx](1_GiaiCaThu/PhieuGiai_26ca.xlsx) | Sheet `Ca thu` (18 ca) và `Ca dau ra` (8 câu hỏi) |
-| **2. Ra khoảng 8 ca kín** | [CaKin_MAU.xlsx](2_RaCaKin/CaKin_MAU.xlsx) | Khoản tiền mới, kèm đáp án và căn cứ của bạn |
+### Câu hỏi
 
-Mỗi file có sheet `Huong dan`. Ô vàng là ô cần điền.
+1. **Luật có trái nhau không?** Có khoản tiền nào mà hai người đọc bảng luật sẽ ra hai kết luận khác nhau không? Nếu có, cho mình một ví dụ.
+2. **BR5 và BR6 có quá chặt không?** Tên và số tiền cùng khớp đúng một khách, nhưng không có mã căn, thì mình vẫn để Cần xác nhận.
+3. **BR3 có hợp lý không?** Tên khách và mã căn trong nội dung chỉ về hai người khác nhau thì mình để Chưa tìm ra, kể cả khi số tiền khớp với khách được nêu tên. Khách đó không được hỏi và có thể vẫn bị nhắc nợ.
+4. **BR5 có quá lỏng không?** Người khác trả hộ, ghi đủ tên khách và mã căn, thì mình để Đã rõ mà không cần giấy uỷ quyền.
+5. **BR10 và BR11:** hỏi tối đa 3 khách và chờ 14 ngày có hợp lý không? Nếu khách không trả lời thì nên tạm dừng nhắc nợ đến khi nào?
 
-**Tải về:** bấm vào file, rồi bấm nút tải xuống (Download raw file).
+Ngoài ra, insight nào bạn thấy căn cứ còn yếu thì góp ý giúp mình.
 
-## Ba điều cần giữ
+**Cách trả lời:** nhắn qua Teams, hoặc đẩy file góp ý lên nhánh của bạn.
 
-1. **Tự giải một mình.** Không hỏi trợ lý AI, không hỏi mình đáp án.
-2. **Chỉ dùng dữ liệu giả.** Không lấy tên khách, số tài khoản hay mã căn thật.
-3. **Gửi file cho mình qua Teams, đừng đẩy lên đây.** Kho này công khai, người khác sẽ thấy bài của bạn.
+### Nếu còn thời gian (không bắt buộc)
 
-## Gửi lại thế nào
+Ra giúp mình khoảng 8 khoản tiền mới kèm đáp án của bạn, theo mẫu [CaKin_MAU.xlsx](2_RaCaKin/CaKin_MAU.xlsx). Việc này xin gửi **qua Teams, đừng đẩy lên đây**, vì mình dùng làm ca kín.
 
-Thêm tên bạn vào cuối tên file rồi gửi. Việc 1 xin gửi trước, để mình kịp chốt đáp án.
+## Góp ý cho Khôi
 
-## Mình làm gì với bài của bạn
-
-- **Việc 1:** so từng ca với bài mình tự giải. Chỗ lệch thì hai bên cùng tìm căn cứ; ca nào chưa thống nhất thì chưa dùng.
-- **Việc 2:** giữ riêng, không dùng khi viết skill, chỉ chạy một lần ở cuối.
+[Trả lời ba câu hỏi của Khôi](GopY/GopY_cho_Khoi.md)
