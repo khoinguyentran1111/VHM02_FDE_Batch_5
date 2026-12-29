@@ -5,8 +5,8 @@
 |---|---|
 | Người làm | Khôi |
 | Khách | Địa ốc Mây Xanh (chủ đầu tư hư cấu) |
-| Phiên bản | 1.2, ngày 28/12/2026 |
-| Tài liệu đi kèm | `De2_02_US_va_BangLuat.md` (US và bảng luật BR1 đến BR15) |
+| Phiên bản | 1.4, ngày 29/12/2026 |
+| Tài liệu đi kèm | `De2_02_US_va_BangLuat.md` (US và bảng luật BR1 đến BR16) |
 
 **Độ chắc:** chưa phỏng vấn được người làm đối soát. Các insight dựa trên hợp đồng và thông báo thu tiền thật, bài viết công khai, và một lần tự dò 20 khoản hư cấu. Nguồn nào là bài của hãng phần mềm thì được ghi rõ, vì họ có lý do để nói quá.
 
@@ -17,10 +17,10 @@
 | # | Insight | Bài đổi gì | Luật |
 |---|---|---|---|
 | 1 | Chờ người trả lời mới lâu, không phải dò danh sách | Mỗi khoản cần hỏi có sẵn tin nhắn gửi đúng người | BR14 |
-| 2 | Tiền đã về mà vẫn bị coi là nợ thì khách chịu thiệt theo hợp đồng | Thêm danh sách tạm dừng nhắc nợ và thứ tự hỏi | BR12, BR15 |
+| 2 | Tiền đã về mà vẫn bị coi là nợ thì khách chịu thiệt theo hợp đồng | Thêm danh sách tạm dừng nhắc nợ có thời hạn, và thứ tự hỏi | BR12, BR15 |
 | 3 | Ngày tiền về mới là ngày khách trả | Giữ ngày trên sao kê | BR13 |
 | 4 | Thiếu vài nghìn đồng vẫn là thiếu | Tách "tiền của ai" và "đã đủ chưa" | BR8 |
-| 5 | Mã căn và tên khách có thể chỉ về hai người khác nhau | Mâu thuẫn thì hỏi lại, không tự chọn | BR4 |
+| 5 | Mã căn và tên khách có thể chỉ về hai người khác nhau | Mâu thuẫn hoặc trùng tên thì hỏi lại, không tự chọn | BR4, BR16 |
 | 6 | Khách chuyển hai lần vì tưởng lần đầu chưa vào | Chỉ nghi trùng khi căn đã đủ tiền | BR9 |
 | 7 | Có tiền không phải của khách, mà ba nhãn không có chỗ cho nó | Thêm cột loại tiền | BR10 |
 
@@ -36,7 +36,7 @@
 
 - **Vướng ở đâu:** khoản chưa rõ chủ không được ghi vào căn, nên căn đó vẫn quá hạn. Hậu quả không chỉ là một tin nhắc nợ.
 - **Biết từ đâu:** [mẫu hợp đồng mua bán nhà ở của HUD](https://hud.com.vn/public/file/1753010562_M01.2%20Hop%20%C4%91ong%20mua%20ban%20nha%20o.pdf), Điều 12.1, tính lãi 10%/năm trên số chậm, và cho bên bán chấm dứt hợp đồng khi một đợt chậm quá 20 ngày.
-- **Bài khác đi:** thêm danh sách căn tạm dừng nhắc nợ (BR12). Hỏi trước khoản có căn nghi vấn trễ lâu nhất, không phải khoản to nhất (BR15).
+- **Bài khác đi:** thêm danh sách căn tạm dừng nhắc nợ, tối đa 5 ngày làm việc (BR12). Hỏi trước khoản có căn nghi vấn trễ lâu nhất, không phải khoản to nhất (BR15).
 
 ### 3. Ngày tiền về mới là ngày khách trả, không phải ngày tìm ra chủ
 
